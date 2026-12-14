@@ -1,23 +1,21 @@
 ### About me
 
-I am a postdoctoral research associate at the [Center for Information Technology Policy (CITP)](https://citp.princeton.edu/citp-people/dominik-stammbach/) and the [Polaris Lab](https://www.polarislab.org/) at Princeton University. I received my Dr. Sc. in Spring 2024 from [ETH Zurich](https://ethz.ch/en.html) for my dissertation on on data-centric automated fact-checking.
+I am currently a senior research engineer at [CNTR](https://www.cntr.com/). Until August 2026, I am a postdoctoral research associate at the [Center for Information Technology Policy (CITP)](https://citp.princeton.edu/citp-people/dominik-stammbach/) and the [Polaris Lab](https://www.polarislab.org/) at Princeton University. I received my Dr. Sc. in Spring 2024 from [ETH Zurich](https://ethz.ch/en.html) for my dissertation on on data-centric automated fact-checking.
 
-My current research centers on legal NLP and AI to support public defenders and improve access to justice. We are developing AI tools to provide computational assistance for public defenders and make their work more effective. In parallel, we are conducting interviews with public defenders across the US to understand their perspectives on AI. Our goal is to identify opportunities and challenges around AI and its implications on the day-to-day work of public defenders, and especially what would be good use cases to develop AI tools for.
+My research focuses on deployed AI systems, legal NLP methods and AI to support public defenders and improve access to justice. I developed AI tools to assist public defenders in New Jersey. In parallel, I conducted qualitative interviews with defenders to understand their perspectives on AI---with the goal to identify opportunities and challenges of AI in public defense.
 
-- email: [dominsta@princeton.edu](mailto:dominsta@princeton.edu)
+- email: [dominsta@princeton.edu](mailto:dominik.stammbach@cntr.com)
 - twitter/X: [dominsta_nlp](https://twitter.com/dominsta_nlp)
 - github: [dominiksinsaarland](https://github.com/dominiksinsaarland)
 - Google scholar [profile](https://scholar.google.com/citations?user=J6RHVgYAAAAJ)
 
-### Current Projects
+### AI For Public Defense
 
 - Together with the New Jersey Office of the Public Defender, we developed and deployed the OPD Resource Library! [CITP Blogpost](https://blog.citp.princeton.edu/2026/07/08/princetons-citp-and-the-nj-office-of-the-public-defender-launch-an-ai-powered-resource-library/), [NJOPD Press Reelease](https://www.nj.gov/defender/media/press/approved/20260708_NJ_OFFICE_OF_THE_PUBLIC_DEFENDER_LAUNCHES_PD_RESOURCE_LIBRARY.shtml), Blog post about our [research agenda on AI for Public Defense](https://www.polarislab.org/#/blog/public-defender-ai)
-- Legal search for public defenders: [Link to draft](https://arxiv.org/pdf/2601.14348)
+- [Legal Retrieval for Public Defenders, Stammbach et al., TMLR 2026](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DHnbKQGRnDt)
 - [How Can AI Augment Access to Justice? Public Defenders' Perspectives on Responsible AI Adoption, Cheong et al., FAccT 2026](https://dl.acm.org/doi/10.1145/3805689.3806526)
 
-### Research (Selected Publications)
-
-- [Legal Domain Adaptation of Modern BERT Models](https://arxiv.org/abs/2606.28538), with Peter Henderson, ICAIL 2026
+### Selected Publications
 
 - [Aligning Large Language Models with Diverse Political Viewpoints](https://aclanthology.org/2024.emnlp-main.412/), with Philine Widmer, Eunjung Cho, Caglar Gulcehre and Elliott Ash, EMNLP 2024
 
@@ -41,9 +39,9 @@ My current research centers on legal NLP and AI to support public defenders and 
 - Organizer of [Accelerating Climate Change Action through Machine Learning](https://appliedmldays.org/): Organized a track in the Conference program at AMLD EPFL on March 25 and 26, 2024
 - Organizer of [Hackathon at Latsis Symposium 2023](https://latsis2023.ethz.ch/hackathon.html): Organized the hackathon during the "Tackling Online Hate Speech and Strengthening Public Discourse" Symposium at ETH Zurich
 
-### Work I contributed to (selected publications)
+### Selected Work I contributed to
 
-- [Who Checks the Citations? Benchmarking Legal Hallucination Detection](https://arxiv.org/pdf/2606.21155), Patty Liu, Dominik Stammbach, Peter Henderson, forthcoming COLM 2026
+- [Who Checks the Citations? Benchmarking Legal Hallucination Detection](https://arxiv.org/pdf/2606.21155), Patty Liu, Dominik Stammbach, Peter Henderson, COLM 2026
 
 - [AI-Assisted Moot Courts: Simulating Justice-Specific Questioning in Oral Arguments](https://dl.acm.org/doi/10.1145/3788646.3789536), Kylie Zhang, Nimra Nadeem, Lucia Zheng, Dominik Stammbach, Peter Henderson, CS&Law 2026
 
