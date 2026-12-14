@@ -1,18 +1,19 @@
 ### About me
 
-I am currently a senior research engineer at [CNTR](https://www.cntr.com/). Until August 2026, I am a postdoctoral research associate at the [Center for Information Technology Policy (CITP)](https://citp.princeton.edu/citp-people/dominik-stammbach/) and the [Polaris Lab](https://www.polarislab.org/) at Princeton University. I received my Dr. Sc. in Spring 2024 from [ETH Zurich](https://ethz.ch/en.html) for my dissertation on on data-centric automated fact-checking.
+I am currently a senior research engineer at [CNTR](https://www.cntr.com/). Until August 2026, I was a postdoctoral research associate at the [Center for Information Technology Policy (CITP)](https://citp.princeton.edu/citp-people/dominik-stammbach/) and the [Polaris Lab](https://www.polarislab.org/) at Princeton University. I received my Dr. Sc. in Spring 2024 from [ETH Zurich](https://ethz.ch/en.html) for my dissertation on data-centric automated fact-checking.
 
-My research focuses on deployed AI systems, legal NLP methods and AI to support public defenders and improve access to justice. I developed AI tools to assist public defenders in New Jersey. In parallel, I conducted qualitative interviews with defenders to understand their perspectives on AI---with the goal to identify opportunities and challenges of AI in public defense.
+My research asks how AI can support expert knowledge work and serve as public interest technology. I start from deployed systems in public institutions and treat them as both objects and means of research.  They let us study how AI is used, improve retrieval methods, build realistic and living benchmarks, and measure the impact of AI on knowledge work. Together with the New Jersey Office of the Public Defender, I built the [OPD Resource Library](https://www.nj.gov/defender/media/press/approved/20260708_NJ_OFFICE_OF_THE_PUBLIC_DEFENDER_LAUNCHES_PD_RESOURCE_LIBRARY.shtml), and I helped [CourtListener deploy semantic search](https://free.law/2026/05/04/semantic-search-on-courtlistener/).
 
-- email: [dominsta@princeton.edu](mailto:dominik.stammbach@cntr.com)
+
+- [email](mailto:dominik.stammbach@cntr.com)
 - twitter/X: [dominsta_nlp](https://twitter.com/dominsta_nlp)
 - github: [dominiksinsaarland](https://github.com/dominiksinsaarland)
 - Google scholar [profile](https://scholar.google.com/citations?user=J6RHVgYAAAAJ)
 
 ### AI For Public Defense
 
-- Together with the New Jersey Office of the Public Defender, we developed and deployed the OPD Resource Library! [CITP Blogpost](https://blog.citp.princeton.edu/2026/07/08/princetons-citp-and-the-nj-office-of-the-public-defender-launch-an-ai-powered-resource-library/), [NJOPD Press Reelease](https://www.nj.gov/defender/media/press/approved/20260708_NJ_OFFICE_OF_THE_PUBLIC_DEFENDER_LAUNCHES_PD_RESOURCE_LIBRARY.shtml), Blog post about our [research agenda on AI for Public Defense](https://www.polarislab.org/#/blog/public-defender-ai)
-- [Legal Retrieval for Public Defenders, Stammbach et al., TMLR 2026](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DHnbKQGRnDt)
+- Together with the New Jersey Office of the Public Defender, I developed and deployed the OPD Resource Library. [CITP Blogpost](https://blog.citp.princeton.edu/2026/07/08/princetons-citp-and-the-nj-office-of-the-public-defender-launch-an-ai-powered-resource-library/), [NJOPD Press Release](https://www.nj.gov/defender/media/press/approved/20260708_NJ_OFFICE_OF_THE_PUBLIC_DEFENDER_LAUNCHES_PD_RESOURCE_LIBRARY.shtml), and Blog post about our [research agenda on AI for Public Defense](https://www.polarislab.org/#/blog/public-defender-ai)
+- [Legal Retrieval for Public Defenders, Stammbach et al., TMLR 2026](https://openreview.net/forum?id=HnbKQGRnDt)
 - [How Can AI Augment Access to Justice? Public Defenders' Perspectives on Responsible AI Adoption, Cheong et al., FAccT 2026](https://dl.acm.org/doi/10.1145/3805689.3806526)
 
 ### Selected Publications
@@ -30,7 +31,7 @@ My research focuses on deployed AI systems, legal NLP methods and AI to support 
 
 ### Involved in the following events
 - Panelist Legal AI Evaluations, [AI4Law&ICML](https://sites.google.com/view/ai4law-icml2026)
-- Editor of the Climactic Change Special Issue [NLP and AI as Climate Solutions: Opportunities and Challenges](https://link.springer.com/collections/igbiebchhh)
+- Editor of the Climatic Change Special Issue [NLP and AI as Climate Solutions: Opportunities and Challenges](https://link.springer.com/collections/igbiebchhh)
 - Organizer of [ClimateNLP 2026](https://nlp4climate.github.io/): Organizing the 3rd Natural Language Processing meets Climate Change Workshop collocated with EMNLP 2026
 - Keynote speaker at the [First International Workshop on Data Mining and AI for Law @ IEEE ICDM2025](https://dmail-workshop.github.io/DMAIL2025/program/)
 - Organizer of [ClimateNLP 2025](https://nlp4climate.github.io/): Organizing the 2nd Natural Language Processing meets Climate Change Workshop collocated with ACL 2025 
